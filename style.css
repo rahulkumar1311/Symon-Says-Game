@@ -1,0 +1,45 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.btn {
+    height: 200px;
+    width: 200px;
+    border-radius: 20%;
+    border: 10px solid black;
+    margin: 2.5rem;
+    cursor: pointer;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.yellow {
+    background-color: #f99b45;
+}
+
+.red {
+    background-color: #d95980;
+}
+
+.green {
+    background-color: #849ff9;
+}
+
+.purple {
+    background-color: #63aac0;
+}
+
+/* Game sequence flash */
+.flash {
+    background-color: white !important;
+}
+
+/* User click flash */
+.userflash {
+    box-shadow: 0 0 20px white;
+}
